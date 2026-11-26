@@ -43,7 +43,7 @@ export const profileData: ProfileData = {
   expandedBio: [
     "Neema Zihalirwa Elisabeth is a Human Resources Professional passionate about people, organizational development, and creating effective workplace environments. She holds a Bachelor's Honours degree in International Relations from Kigali Independent University and a State Diploma in General Pedagogy from Himbi Institute. Her interdisciplinary academic background provides a foundation in communication, education, international affairs, and human development.",
 
-    "Her professional experience includes working with Diaspora Together Trust and Support Association (DTTASA), where she contributes to the human resources function through recruitment, candidate screening, shortlisting, interview coordination, volunteer onboarding, HR documentation, and volunteer relations. Her responsibilities involve supporting recruitment processes, maintaining candidate information, communicating with applicants, and contributing to organized and accountable HR practices.",
+    "Her professional experience includes serving as Head of Human Resources at Diaspora Together Trust and Support Association (DTTASA), where she leads the human resources function through recruitment strategy, candidate screening, shortlisting, interview coordination, volunteer onboarding, HR documentation, and volunteer relations. Her responsibilities involve steering recruitment processes, maintaining candidate information, communicating with applicants, and establishing organized, accountable HR practices.",
 
     "Beyond traditional HR responsibilities, Neema has developed an understanding of operational coordination through her work with KaziEasy, an emerging technology-driven business serving micro and small enterprises. Her responsibilities include operational research, competitor analysis, organizational coordination, and supporting the development of business processes.",
 
@@ -114,13 +114,38 @@ export const profileData: ProfileData = {
   experience: [
     {
       id: "exp-1",
+      role: "Head of Human Resources",
+      organization:
+        "Diaspora Together Trust and Support Association (DTTASA)",
+      period: "Nov 2026 – Present",
+      location: "Remote",
+      description:
+        "Leading the organization's human resources function across recruitment strategy, talent acquisition, volunteer management, onboarding frameworks, HR documentation, and administrative coordination.",
+      responsibilities: [
+        "Steering recruitment strategies and reviewing candidate profiles against organizational requirements.",
+        "Overseeing screening, assessment, and shortlisting of international candidates and volunteers.",
+        "Managing interview coordination and applicant communication across diverse time zones.",
+        "Leading volunteer onboarding, orientation frameworks, and retention follow-up.",
+        "Maintaining recruitment records, compliance documentation, and candidate data privacy.",
+        "Directing volunteer engagement initiatives and high-level stakeholder correspondence.",
+        "Establishing recruitment tracking systems, executive reporting, and departmental workflows.",
+        "Leading the implementation and refinement of organizational HR policies and procedures."
+      ],
+      achievements: [
+        "Promoted to Head of Human Resources following demonstrated leadership, operational rigor, and a 93.3% performance score.",
+        "Directing people and volunteer operations across global teams."
+      ],
+      status: "confirmed"
+    },
+    {
+      id: "exp-2",
       role: "Human Resources Officer",
       organization:
         "Diaspora Together Trust and Support Association (DTTASA)",
-      period: "2025 – Present",
+      period: "2025 – Nov 2026",
       location: "Remote",
       description:
-        "Supporting the organization's human resources function through recruitment, talent acquisition, volunteer management, onboarding, HR documentation, and administrative coordination.",
+        "Supported the organization's human resources function through recruitment, talent acquisition, volunteer management, onboarding, HR documentation, and administrative coordination.",
       responsibilities: [
         "Reviewing CVs and applications against organizational requirements.",
         "Screening, assessing, and shortlisting candidates and volunteers.",
@@ -133,13 +158,13 @@ export const profileData: ProfileData = {
       ],
       achievements: [
         "Successfully completed the DTTASA HR internship with a final evaluation of 93.3%.",
-        "Progressed from an HR internship into an HR Officer volunteer role.",
+        "Progressed from an HR internship into an ongoing HR Officer role.",
         "Developed practical experience supporting recruitment and volunteer management processes."
       ],
       status: "confirmed"
     },
     {
-      id: "exp-2",
+      id: "exp-3",
       role: "Lead Operations",
       organization: "KaziEasy",
       period: "2026 – Present",
@@ -156,7 +181,7 @@ export const profileData: ProfileData = {
       status: "confirmed"
     },
     {
-      id: "exp-3",
+      id: "exp-4",
       role: "Co-Founder & Initiative Lead",
       organization: "Umoja",
       period: "2024 – Present",
@@ -176,7 +201,7 @@ export const profileData: ProfileData = {
       status: "confirmed"
     },
     {
-      id: "exp-4",
+      id: "exp-5",
       role: "Writing Fellow & Policy Columnist",
       organization: "African Liberty",
       period: "2024 – Present",

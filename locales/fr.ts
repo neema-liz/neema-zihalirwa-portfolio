@@ -56,12 +56,19 @@ export const fr = {
     viewAll: "Tout voir",
     readDetails: "Voir les détails",
     roles: {
-      dttasa: {
-        role: "Chargée RH (Bénévole)",
+      dttasaHead: {
+        role: "Responsable des Ressources Humaines",
         org: "DTTASA",
         location: "À distance",
-        period: "2026 – Présent",
-        desc: "Sourcing, présélection, entretiens, intégration des bénévoles et tenue rigoureuse des dossiers administratifs.",
+        period: "Nov 2026 – Présent",
+        desc: "Direction du pôle RH : stratégie de recrutement, intégration des bénévoles et politiques RH.",
+      },
+      dttasa: {
+        role: "Chargée des Ressources Humaines",
+        org: "DTTASA",
+        location: "À distance",
+        period: "2025 – Nov 2026",
+        desc: "Sourcing, présélection, entretiens, intégration des bénévoles et suivi des dossiers administratifs.",
       },
       kazieasy: {
         role: "Responsable des Opérations",
@@ -69,6 +76,20 @@ export const fr = {
         location: "Hybride",
         period: "2026 – Présent",
         desc: "Coordination opérationnelle, structuration des processus et soutien au développement de l'équipe.",
+      },
+      umoja: {
+        role: "Cofondatrice & Responsable",
+        org: "Umoja",
+        location: "Communautaire / RDC",
+        period: "2024 – Présent",
+        desc: "Initiative d'entraide pour soutenir les frais de scolarité, les soins d'urgence et la dignité des étudiants.",
+      },
+      africanLiberty: {
+        role: "Writing Fellow & Chroniqueuse",
+        org: "African Liberty",
+        location: "Panafricain / En ligne",
+        period: "2024 – Présent",
+        desc: "Analyses et chroniques sur l'employabilité des jeunes, la formation technique et les politiques publiques.",
       },
     },
   },
@@ -579,9 +600,31 @@ export const fr = {
       roles: [
         {
           id: "exp-1",
+          role: "Responsable des Ressources Humaines (Head of HR)",
+          org: "DTTASA",
+          period: "Nov 2026 – Présent",
+          location: "À distance",
+          desc: "Direction du département des ressources humaines : stratégie de recrutement, accueil des bénévoles, conformité et coordination opérationnelle.",
+          responsibilities: [
+            "Pilotage de la stratégie globale de recrutement et sélection des talents.",
+            "Supervision des évaluations, entretiens et sélection des profils qualifiés.",
+            "Coordination des équipes et des entretiens sur plusieurs fuseaux horaires.",
+            "Structuration du parcours d'intégration et suivi des bénévoles.",
+            "Tenue des registres RH, conformité et documentation officielle.",
+            "Animation de la communication interne et relations bénévoles.",
+            "Rapports de recrutement et suivi des indicateurs opérationnels.",
+            "Conception et mise en œuvre des politiques RH de l'organisation.",
+          ],
+          milestones: [
+            "Promue Responsable des Ressources Humaines (Head of HR) pour son leadership opérationnel.",
+            "Supervision globale des opérations bénévoles et des équipes internationales.",
+          ],
+        },
+        {
+          id: "exp-2",
           role: "Chargée des Ressources Humaines",
           org: "DTTASA",
-          period: "2025 – Présent",
+          period: "2025 – Nov 2026",
           location: "À distance",
           desc: "Gestion opérationnelle RH : recrutement, acquisition de talents, accueil et intégration des bénévoles, tenue des dossiers et suivi administratif.",
           responsibilities: [
@@ -601,7 +644,7 @@ export const fr = {
           ],
         },
         {
-          id: "exp-2",
+          id: "exp-3",
           role: "Responsable des Opérations",
           org: "KaziEasy",
           period: "2026 – Présent",
@@ -617,7 +660,7 @@ export const fr = {
           milestones: [],
         },
         {
-          id: "exp-3",
+          id: "exp-4",
           role: "Cofondatrice & Responsable",
           org: "Umoja",
           period: "2024 – Présent",
@@ -635,7 +678,7 @@ export const fr = {
           ],
         },
         {
-          id: "exp-4",
+          id: "exp-5",
           role: "Writing Fellow & Chroniqueuse",
           org: "African Liberty",
           period: "2024 – Présent",
@@ -745,12 +788,12 @@ export const fr = {
       {
         id: "dttasa",
         slug: "dttasa-volunteer-intake-system",
-        role: "Chargée RH & Coordinatrice des Bénévoles",
+        role: "Responsable des Ressources Humaines & Coordinatrice",
         title: "Structuration du recrutement et de l'intégration internationale de bénévoles",
         situation: "DTTASA coordonne des bénévoles et membres de la diaspora sur plusieurs continents. L'afflux de candidatures sans critères harmonisés créait des retards, des goulots administratifs et une intégration inégale.",
-        collaboration: "En tant que Chargée RH à distance, j'ai structuré un parcours complet de recrutement et d'intégration : grille d'évaluation objective, tri méthodique des CV, entretiens sur différents fuseaux horaires et guide d'accueil sur 90 jours.",
+        collaboration: "En tant que Responsable RH (promue après mes rôles de chargée RH et stagiaire), j'ai structuré un parcours complet de recrutement et d'intégration : grille d'évaluation objective, tri méthodique des CV, entretiens sur différents fuseaux horaires et guide d'accueil sur 90 jours.",
         impact: [
-          "Évaluation de stage réussie avec un score de 93,3 % et promotion vers le rôle de Chargée RH.",
+          "Promue Responsable des Ressources Humaines suite à la restructuration réussie du pôle recrutement.",
           "100 % de conformité des dossiers administratifs et d'engagement des bénévoles.",
           "Réduction nette des délais de réponse grâce à un suivi centralisé des candidatures.",
           "Expérience candidat bienveillante et professionnelle renforçant la réputation de l'organisation.",

@@ -24,7 +24,7 @@ export const clientStories: ClientStory[] = [
     slug: "dttasa-volunteer-intake-system",
     client: "Diaspora Together Trust & Support Association (DTTASA)",
     sector: "International Non-Profit & Diaspora Engagement",
-    role: "Human Resources Officer & Volunteer Coordinator",
+    role: "Head of Human Resources & Volunteer Coordinator",
     period: "2025 – Present",
     title: "Structuring a Cross-Border Volunteer Recruitment & Onboarding System",
     homepageTeaser:
@@ -32,9 +32,9 @@ export const clientStories: ClientStory[] = [
     situation:
       "DTTASA coordinates cross-border volunteers and diaspora community members across multiple continents. As volunteer interest expanded, applicant inquiries were arriving through disparate, informal channels without unified evaluation criteria. This created administrative bottlenecks, delayed response times, and inconsistent onboarding documentation for incoming contributors.",
     collaboration:
-      "Working remotely as an HR Officer and intern, I partnered with organizational leadership to establish a structured, repeatable recruitment and onboarding workflow. I reviewed and screened incoming CVs against organizational requirements, designed clear evaluation rubrics, scheduled and coordinated candidate interviews across differing time zones, and built an end-to-end welcome checklist to support volunteers through their first 90 days.",
+      "Serving as Head of Human Resources (advancing from HR Officer and intern), I partnered with organizational leadership to establish a structured, repeatable recruitment and onboarding workflow. I reviewed and screened incoming CVs against organizational requirements, designed clear evaluation rubrics, scheduled and coordinated candidate interviews across differing time zones, and built an end-to-end welcome checklist to support volunteers through their first 90 days.",
     impact: [
-      "Completed the rigorous DTTASA HR evaluation with a 93.3% performance score and progressed from intern to ongoing HR Officer.",
+      "Promoted to Head of Human Resources following demonstrated leadership, operational rigor, and a 93.3% performance score.",
       "Achieved 100% record completeness for volunteer compliance documentation and safeguarding files.",
       "Significantly accelerated candidate screening turnaround through centralized application tracking.",
       "Maintained empathetic, professional candidate communications that elevated the organization's reputation among international applicants.",

@@ -56,12 +56,19 @@ export const en = {
     viewAll: "All experience",
     readDetails: "Read full role details",
     roles: {
-      dttasa: {
-        role: "HR Officer",
+      dttasaHead: {
+        role: "Head of Human Resources",
         org: "DTTASA",
         location: "Remote",
-        period: "2026 – Present",
-        desc: "Supporting the human resources function through candidate sourcing, screening, interview coordination, volunteer onboarding, and record management.",
+        period: "Nov 2026 – Present",
+        desc: "Directing organizational recruitment strategies, volunteer intake, HR policy, and cross-border people operations.",
+      },
+      dttasa: {
+        role: "Human Resources Officer",
+        org: "DTTASA",
+        location: "Remote",
+        period: "2025 – Nov 2026",
+        desc: "Supported the human resources function through candidate sourcing, screening, interview coordination, volunteer onboarding, and record management.",
       },
       kazieasy: {
         role: "Lead Operations",
@@ -69,6 +76,20 @@ export const en = {
         location: "Hybrid / Regional",
         period: "2026 – Present",
         desc: "Contributing to operational coordination and business development processes within an emerging technology-driven business serving micro and small enterprises.",
+      },
+      umoja: {
+        role: "Co-Founder & Initiative Lead",
+        org: "Umoja",
+        location: "Community / DRC",
+        period: "2024 – Present",
+        desc: "Co-founded a community mutual aid initiative providing transparent, accountable assistance for school tuition and student welfare.",
+      },
+      africanLiberty: {
+        role: "Writing Fellow & Policy Columnist",
+        org: "African Liberty",
+        location: "Pan-African / Remote",
+        period: "2024 – Present",
+        desc: "Researching labor market mismatches and authoring syndicated columns on youth employability and TVET education.",
       },
     },
   },
@@ -274,7 +295,7 @@ export const en = {
           desc: "Focus on diplomacy, international cooperation, and governance. Served as International Relations Class Advisor and completed academic research examining UNICEF's contribution to child welfare.",
         },
         {
-          period: "2017 – 2020 · Goma, DRC",
+          period: "2015 – 2020 · Goma, DRC",
           degree: "State Diploma in General Pedagogy",
           institution: "Himbi Institute",
           desc: "Foundational study in education psychology, learning processes, communication dynamics, and instructional methods.",
@@ -579,11 +600,33 @@ export const en = {
       roles: [
         {
           id: "exp-1",
+          role: "Head of Human Resources",
+          org: "Diaspora Together Trust and Support Association (DTTASA)",
+          period: "Nov 2026 – Present",
+          location: "Remote",
+          desc: "Leading the organization's human resources function across recruitment strategy, talent acquisition, volunteer management, onboarding frameworks, HR documentation, and administrative coordination.",
+          responsibilities: [
+            "Steering recruitment strategies and reviewing candidate profiles against organizational requirements.",
+            "Overseeing screening, assessment, and shortlisting of international candidates and volunteers.",
+            "Managing interview coordination and applicant communication across diverse time zones.",
+            "Leading volunteer onboarding, orientation frameworks, and retention follow-up.",
+            "Maintaining recruitment records, compliance documentation, and candidate data privacy.",
+            "Directing volunteer engagement initiatives and high-level stakeholder correspondence.",
+            "Establishing recruitment tracking systems, executive reporting, and departmental workflows.",
+            "Leading the implementation and refinement of organizational HR policies and procedures.",
+          ],
+          milestones: [
+            "Promoted to Head of Human Resources following demonstrated leadership, operational rigor, and a 93.3% performance score.",
+            "Directing people and volunteer operations across global teams.",
+          ],
+        },
+        {
+          id: "exp-2",
           role: "Human Resources Officer",
           org: "Diaspora Together Trust and Support Association (DTTASA)",
-          period: "2025 – Present",
+          period: "2025 – Nov 2026",
           location: "Remote",
-          desc: "Supporting the organization's human resources function through recruitment, talent acquisition, volunteer management, onboarding, HR documentation, and administrative coordination.",
+          desc: "Supported the organization's human resources function through recruitment, talent acquisition, volunteer management, onboarding, HR documentation, and administrative coordination.",
           responsibilities: [
             "Reviewing CVs and applications against organizational requirements.",
             "Screening, assessing, and shortlisting candidates and volunteers.",
@@ -596,12 +639,12 @@ export const en = {
           ],
           milestones: [
             "Successfully completed the DTTASA HR internship with a final evaluation of 93.3%.",
-            "Progressed from an HR internship into an HR Officer volunteer role.",
+            "Progressed from an HR internship into an ongoing HR Officer role.",
             "Developed practical experience supporting recruitment and volunteer management processes.",
           ],
         },
         {
-          id: "exp-2",
+          id: "exp-3",
           role: "Lead Operations",
           org: "KaziEasy",
           period: "2026 – Present",
@@ -617,7 +660,7 @@ export const en = {
           milestones: [],
         },
         {
-          id: "exp-3",
+          id: "exp-4",
           role: "Co-Founder & Initiative Lead",
           org: "Umoja",
           period: "2024 – Present",
@@ -635,10 +678,10 @@ export const en = {
           ],
         },
         {
-          id: "exp-4",
+          id: "exp-5",
           role: "Writing Fellow & Policy Columnist",
           org: "African Liberty",
-          period: "2024 – Present",
+          period: "2026 – Present",
           location: "Pan-African / Remote",
           desc: "Conducting labor market research and authoring syndicated opinion columns on youth employability, TVET vocational training, informal labor markets, and governance across Africa.",
           responsibilities: [
@@ -675,7 +718,7 @@ export const en = {
           degree: "State Diploma (Diplôme d'État)",
           field: "General Pedagogy",
           institution: "Himbi Institute, Goma, DRC",
-          period: "2017 – 2020",
+          period: "2014 – 2020",
           highlights: [
             "Academic foundation in education, pedagogy, communication, and learning.",
             "Developed an understanding of educational processes and individual development.",
@@ -745,12 +788,12 @@ export const en = {
       {
         id: "dttasa",
         slug: "dttasa-volunteer-intake-system",
-        role: "Human Resources Officer & Volunteer Coordinator",
+        role: "Head of Human Resources & Volunteer Coordinator",
         title: "Structuring a Cross-Border Volunteer Recruitment & Onboarding System",
         situation: "DTTASA coordinates cross-border volunteers and diaspora community members across multiple continents. As volunteer interest expanded, applicant inquiries were arriving through disparate, informal channels without unified evaluation criteria. This created administrative bottlenecks, delayed response times, and inconsistent onboarding documentation for incoming contributors.",
-        collaboration: "Working remotely as an HR Officer and intern, I partnered with organizational leadership to establish a structured, repeatable recruitment and onboarding workflow. I reviewed and screened incoming CVs against organizational requirements, designed clear evaluation rubrics, scheduled and coordinated candidate interviews across differing time zones, and built an end-to-end welcome checklist to support volunteers through their first 90 days.",
+        collaboration: "Serving as Head of Human Resources (advancing from HR Officer and intern), I partnered with organizational leadership to establish a structured, repeatable recruitment and onboarding workflow. I reviewed and screened incoming CVs against organizational requirements, designed clear evaluation rubrics, scheduled and coordinated candidate interviews across differing time zones, and built an end-to-end welcome checklist to support volunteers through their first 90 days.",
         impact: [
-          "Completed the rigorous DTTASA HR evaluation with a 93.3% performance score and progressed from intern to ongoing HR Officer.",
+          "Promoted to Head of Human Resources following demonstrated leadership, operational rigor, and a 93.3% performance score.",
           "Achieved 100% record completeness for volunteer compliance documentation and safeguarding files.",
           "Significantly accelerated candidate screening turnaround through centralized application tracking.",
           "Maintained empathetic, professional candidate communications that elevated the organization's reputation among international applicants.",

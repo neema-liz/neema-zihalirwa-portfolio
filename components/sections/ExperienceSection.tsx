@@ -40,7 +40,18 @@ export function ExperienceSection() {
         <div className="space-y-6 sm:space-y-8">
           {profileData.experience.map((exp, index) => {
             const numberStr = String(index + 1).padStart(2, "0");
-            const roleKey = exp.id === "exp-1" ? "dttasa" : exp.id === "exp-2" ? "kazieasy" : null;
+            const roleKey =
+              exp.id === "exp-1"
+                ? "dttasaHead"
+                : exp.id === "exp-2"
+                ? "dttasa"
+                : exp.id === "exp-3"
+                ? "kazieasy"
+                : exp.id === "exp-4"
+                ? "umoja"
+                : exp.id === "exp-5"
+                ? "africanLiberty"
+                : null;
             const roleData = roleKey ? t.experienceSection.roles[roleKey] : null;
 
             const roleTitle = roleData?.role || exp.role;
